@@ -4,6 +4,19 @@ All notable changes to the Bambuser Commerce SDK for iOS.
 
 ---
 
+## 4.1.0
+
+### New
+
+- Live and pre-recorded shows can now show a thumbnail. Use the show's own curtain or snapshot or provide your own image, with the new `thumbnail` configuration.
+
+### Improvements
+
+- Improved playback of shoppable videos.
+- General stability improvements and bug fixes.
+
+---
+
 ## 4.0.1
 
 ### Improvements

@@ -7327,6 +7327,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BambuserCommerceSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -9101,6 +9111,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BambuserCommerceSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -9391,7 +9411,7 @@
       "kind": "StringLiteral",
       "offset": 221,
       "length": 7,
-      "value": "\"4.0.1\""
+      "value": "\"4.1.0\""
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Environment.swift",
@@ -9681,6 +9701,27 @@
       "value": "\"en-US\""
     },
     {
+      "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/WebViewManager\/LiveConfigurationManager.swift",
+      "kind": "StringLiteral",
+      "offset": 852,
+      "length": 11,
+      "value": "\"thumbnail\""
+    },
+    {
+      "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/WebViewManager\/LiveConfigurationManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1044,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/LivePlayerStrategy.swift",
+      "kind": "BooleanLiteral",
+      "offset": 319,
+      "length": 4,
+      "value": "true"
+    },
+    {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Models\/VOD\/MediaAssetData.swift",
       "kind": "StringLiteral",
       "offset": 382,
@@ -9759,113 +9800,120 @@
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
+      "kind": "IntegerLiteral",
+      "offset": 738,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "Array",
-      "offset": 693,
+      "offset": 831,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "Array",
-      "offset": 747,
+      "offset": 885,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "Array",
-      "offset": 815,
+      "offset": 953,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 861,
+      "offset": 999,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "Dictionary",
-      "offset": 927,
+      "offset": 1065,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 1113,
+      "offset": 1251,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 9172,
+      "offset": 10155,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 14688,
+      "offset": 15837,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 15551,
+      "offset": 16700,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 15554,
+      "offset": 16703,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 15566,
+      "offset": 16715,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 15569,
+      "offset": 16718,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 15580,
+      "offset": 16729,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 15583,
+      "offset": 16732,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 15595,
+      "offset": 16744,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Player\/PlayerViewImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 15822,
+      "offset": 16971,
       "length": 5,
       "value": "false"
     },
@@ -10064,6 +10112,13 @@
       "offset": 627,
       "length": 3,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/ShoppableVideo\/ThumbnailView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 281,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/gitlabrunner\/builds\/M1xBhyqRW\/0\/team-mobile\/commerce-sdk\/bambuser-commerce-sdk-ios\/Files\/Sources\/BambuserCommerceSDK\/Implementation\/VideoPlayer\/Models\/Tracking\/TrackingDataModel.swift",

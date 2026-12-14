@@ -80,6 +80,39 @@ let playerView = bambuser.createPlayerView(
 playerView.delegate = self
 ```
 
+##### Thumbnail
+
+A live or pre-recorded show can show a thumbnail in the player view until the video starts playing. It is off by default. Turn it on with the `thumbnail` dictionary in the video configuration:
+
+```swift
+let thumbnail: [String: Sendable] = [
+    "enabled": true,
+    "source": "curtain",            // "curtain" (default) or "snapshot"
+    "showPlayButton": false,
+    "showLoadingIndicator": true,
+    "contentMode": "scaleAspectFill"
+    // "preview": URL(string: "https://example.com/image.jpg")! // Optional custom image. Used instead of `source`.
+]
+
+let playerView = bambuser.createPlayerView(
+    videoConfiguration: .init(
+        type: .live(id: "xxx"),
+        events: ["*"],
+        configuration: [
+            "thumbnail": thumbnail,
+            "autoplay": true
+        ]
+    )
+)
+```
+
+**source values:**
+
+- `"curtain"` – The before show curtain. Uses the curtain set on the show, then the default curtain from the theme, then the show snapshot.
+- `"snapshot"` – The show snapshot. It is available once the show has started.
+
+If no image is found, no thumbnail is shown. Tapping the thumbnail starts playback and calls `onThumbnailTapped`. The thumbnail stays visible, with the loading indicator, until the video is playing. If the video is not playing 10 seconds after the tap, for example because the show has not started, the thumbnail is removed and the player is shown. GIFs are shown as a still image. For `.onDemand` videos only a custom `preview` image is supported. The other options work as described in [Thumbnail Configuration](#thumbnail-configuration).
+
 #### Shoppable Videos (SKU)
 
 ```swift
